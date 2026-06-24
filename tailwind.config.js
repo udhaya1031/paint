@@ -24,8 +24,9 @@ export default {
         'chunky-sm': '4px 4px 0px 0px rgba(32,29,26,1)',
       },
       animation: {
-        drip: 'drip 3s ease-in-out infinite',
-        float: 'float 6s ease-in-out infinite',
+        drip:    'drip 3s ease-in-out infinite',
+        float:   'float 6s ease-in-out infinite',
+        marquee: 'marquee 30s linear infinite',
       },
       keyframes: {
         drip: {
@@ -35,6 +36,10 @@ export default {
         float: {
           '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
           '50%': { transform: 'translateY(-14px) rotate(3deg)' },
+        },
+        marquee: {
+          '0%':   { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(-50%)' },
         },
       },
     },

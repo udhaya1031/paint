@@ -1,4 +1,5 @@
-import { Star, Quote } from 'lucide-react'
+import { Star, Quote, ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 
 const REVIEWS = [
   {
@@ -50,6 +51,15 @@ export default function Reviews() {
             </div>
           </div>
         ))}
+      </div>
+
+      <div className="text-center mt-10">
+        <Link
+          to="/reviews"
+          className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-charcoal text-cream font-semibold border-2 border-charcoal shadow-chunky-sm hover:bg-cherry hover:border-cherry transition-all"
+        >
+          See all 40,000+ reviews <ArrowRight size={16} />
+        </Link>
       </div>
     </section>
   )
